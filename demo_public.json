@@ -1,0 +1,29 @@
+[
+  {
+    "legal_name": "广州尚品宅配家居股份有限公司",
+    "names": [
+      "尚品宅配"
+    ],
+    "security_code": "300616",
+    "area": "广东省广州市天河区花城大道85号3501房之自编01-05单元",
+    "industry": "制造业",
+    "source_kind": "外部检索 · 深交所",
+    "entity_type": "上市主体",
+    "source": "https://www.szse.cn/certificate/individual/index.html?code=300616",
+    "index_source": "https://www.cninfo.com.cn/new/data/szse_stock.json",
+    "retrieved_at": 1797528009
+  },
+  {
+    "legal_name": "德华兔宝宝装饰新材股份有限公司",
+    "names": [
+      "兔宝宝"
+    ],
+    "area": "浙江省德清县洛舍镇工业区",
+    "industry": "制造业",
+    "source_kind": "外部检索 · 深交所",
+    "entity_type": "上市主体",
+    "source": "https://www.szse.cn/certificate/individual/index.html?code=002043",
+    "index_source": "https://www.cninfo.com.cn/new/data/szse_stock.json",
+    "retrieved_at": 1797522887
+  }
+]
